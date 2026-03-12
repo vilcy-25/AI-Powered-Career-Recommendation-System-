@@ -1,0 +1,11 @@
+career,description,required_skills,avg_salary,education,outlook
+Software Engineer,Designs and develops software applications,"Python, Java, SQL, Problem Solving, Communication",105000,"Bachelor's in CS",Excellent
+Data Scientist,Analyzes complex data to drive business decisions,"Python, Statistics, Machine Learning, SQL, Communication",120000,"Master's in Data Science",Excellent
+Doctor,Diagnoses and treats medical conditions,"Empathy, Attention to Detail, Problem Solving, Communication",200000,"Medical Degree",Excellent
+Teacher,Educates students in various subjects,"Communication, Patience, Organization, Subject Knowledge",60000,"Bachelor's in Education",Good
+Graphic Designer,Creates visual concepts and designs,"Creativity, Adobe Suite, Communication, Attention to Detail",55000,"Bachelor's in Design",Good
+Marketing Manager,Develops marketing strategies,"Communication, Analytics, Creativity, Leadership",90000,"Bachelor's in Marketing",Good
+Financial Analyst,Analyzes financial data for investment decisions,"Analytical Skills, Excel, Finance Knowledge, Communication",85000,"Bachelor's in Finance",Good
+Civil Engineer,Designs and oversees construction projects,"AutoCAD, Problem Solving, Project Management, Math",87000,"Bachelor's in Civil Engineering",Good
+Lawyer,Represents clients in legal matters,"Research, Communication, Critical Thinking, Writing",120000,"Law Degree",Good
+Nurse,Provides patient care and support,"Empathy, Attention to Detail, Communication, Stamina",75000,"Nursing Degree",Excellent

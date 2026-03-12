@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Career Recommendation System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI-Powered Career Recommendation System</h1>
+            <p>Discover your ideal career path based on your skills and interests</p>
+        </header>
+        
+        <main>
+            <form id="recommendation-form" action="/recommend" method="POST">
+                <div class="form-section">
+                    <h2>Your Skills</h2>
+                    <p>Select all the skills you possess:</p>
+                    
+                    <div class="skills-container">
+                        {% for category in categories %}
+                        <div class="skill-category">
+                            <h3>{{ category }} Skills</h3>
+                            <div class="skill-grid">
+                                {% for skill in skills %}
+                                    {% if skill in category_skills[category] %}
+                                    <label class="skill-checkbox">
+                                        <input type="checkbox" name="skills[]" value="{{ skill }}">
+                                        {{ skill }}
+                                    </label>
+                                    {% endif %}
+                                {% endfor %}
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+                
+                <div class="form-section">
+                    <h2>Your Interests</h2>
+                    <p>Tell us about your interests and what you enjoy doing:</p>
+                    <textarea 
+                        name="interests" 
+                        rows="4" 
+                        placeholder="e.g., I enjoy solving problems, working with technology, helping people, creating art..."
+                        required
+                    ></textarea>
+                </div>
+                
+                <div class="form-section">
+                    <h2>Additional Preferences (Optional)</h2>
+                    
+                    <div class="preference-group">
+                        <label for="education">Education Level:</label>
+                        <select name="education" id="education">
+                            <option value="">Any</option>
+                            <option value="highschool">High School</option>
+                            <option value="bachelors">Bachelor's Degree</option>
+                            <option value="masters">Master's Degree</option>
+                            <option value="doctorate">Doctorate</option>
+                        </select>
+                    </div>
+                    
+                    <div class="preference-group">
+                        <label for="work_environment">Preferred Work Environment:</label>
+                        <select name="work_environment" id="work_environment">
+                            <option value="">Any</option>
+                            <option value="office">Office</option>
+                            <option value="remote">Remote</option>
+                            <option value="outdoor">Outdoor</option>
+                            <option value="lab">Laboratory</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn-primary">Get Recommendations</button>
+            </form>
+            
+            <div id="loading" style="display: none;">
+                <div class="spinner"></div>
+                <p>Analyzing your profile...</p>
+            </div>
+        </main>
+    </div>
+    
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
